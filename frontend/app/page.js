@@ -34,7 +34,8 @@ import {
   AlertCircle,
 } from "lucide-react";
 
-const API_URL = "http://localhost:5000/api";
+// const API_URL = "http://localhost:5000/api";
+const API_URL = "https://bulk-email-sender-05ky.onrender.com/api";
 
 const navigation = [
   {
