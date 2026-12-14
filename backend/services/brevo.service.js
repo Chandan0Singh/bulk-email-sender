@@ -29,6 +29,12 @@ const sendEmail = async ({ to, subject, htmlContent }) => {
                             name: to.name || to.email
                         }
                     ],
+
+                    replyTo: {
+                        email: process.env.BREVO_REPLY_TO_EMAIL,
+                        name: process.env.BREVO_REPLY_TO_NAME || "StackCraft Support"
+                    },
+
                     subject,
                     htmlContent
                 })
