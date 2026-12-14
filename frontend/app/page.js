@@ -538,7 +538,7 @@ Hello {{name}},
 We are happy to connect with {{company}}.
 
 Regards,
-BulkMailer`}
+StackCraft Team`}
                     className="min-h-[280px] w-full resize-y rounded-b-lg border border-t-0 border-gray-200 p-4 text-sm text-gray-700 outline-none focus:border-purple-400"
                   />
 
